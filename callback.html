@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" />
+  <title>Inbox Drop – finishing login</title>
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 40px;">
+  <p>Finishing TikTok login… If nothing happens, make sure Inbox Drop is running on this computer (<code>npm start</code>).</p>
+  <script>
+    // TikTok sends the login result here (a fixed https address). Pass it straight to the
+    // Inbox Drop app running on this computer. Nothing is stored or sent anywhere else.
+    // Change 3000 if you run the app on another port.
+    location.replace('http://localhost:3000/auth/tiktok/callback' + location.search);
+  </script>
+</body>
+</html>
